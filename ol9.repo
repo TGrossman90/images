@@ -1,0 +1,17 @@
+[ol9-appstream]
+name = OL9-AppStream
+baseurl = https://yum.oracle.com/repo/OracleLinux/OL9/appstream/x86_64
+enabled = 1
+gpgcheck = 0
+
+[ol9-addons]
+name = OL9-AddOns
+baseurl = https://yum.oracle.com/repo/OracleLinux/OL9/addons/x86_64
+enabled = 1
+gpgcheck = 0
+
+[ol9-developer-epel]
+name = OL9-Developer-EPEL
+baseurl = https://yum.oracle.com/repo/OracleLinux/OL9/developer/EPEL/x86_64
+enabled = 1
+gpgcheck = 0
